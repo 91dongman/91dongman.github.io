@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[
+	'bimxrxwjz.cc',
 	'jzcacndj.cc',
 	'atdxfmqhn.cc',
-	'rhjrfwrhc.cc',
 ];                                                                                                                  
 
 var JumpPage="https://dongman12.net";
