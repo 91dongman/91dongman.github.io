@@ -42,7 +42,7 @@ var urls=[
 	'bimxrxwjz.cc',
 ];                                                                                                                  
 
-var JumpPage="https://dongman12.net";
+var JumpPage="https://dongman13.net";
 
 var newestUrls = [];
 
