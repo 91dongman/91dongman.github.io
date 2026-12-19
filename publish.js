@@ -56,6 +56,9 @@ var otherUrls = [
 ];
 var foreverUrls = [
 	  'https://91dongman.net',
+	'https://91dongman.fun',
+	'https://91dongmans.com',
+	'https://91dongman.me',
 	JumpPage,
 	'https://dongmanwang.net',
 	
