@@ -42,7 +42,7 @@ var urls=[
 	'eafhacjyi.cc',
 ];                                                                                                                  
 
-var JumpPage="https://dongman14.net";
+var JumpPage="https://dongman15.net";
 
 var newestUrls = [];
 
