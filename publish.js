@@ -42,7 +42,7 @@ var urls=[
 	'eoocyyulpe.cc',
 ];                                                                                                                  
 
-var JumpPage="https://dongman15.net";
+var JumpPage="https://dongman16.net";
 
 var newestUrls = [];
 
